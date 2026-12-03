@@ -22,3 +22,9 @@ Set `OPENAI_API_KEY` in `.env.local` before starting the server. Open http://loc
 - Try “My dog's name is Pepper” and then “What is my dog's name?” to check conversation context.
 
 Run `npm run build` to check the production build.
+
+## Screenshots
+
+- [Welcome screen](screenshots/welcome.jpg)
+- [Markdown conversation with a mocked OpenAI response](screenshots/conversation-demo.jpg)
+- [Error and retry state](screenshots/retry.jpg)
