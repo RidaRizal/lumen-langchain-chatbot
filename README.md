@@ -1,18 +1,17 @@
 # Lumen AI Chat
 
-Lumen is a general-purpose chatbot built with Next.js, React, Tailwind CSS, and LangChain.js. The server invokes OpenAI through LangChain's `ChatOpenAI`.
+Lumen is a general-purpose chatbot built with Next.js, React, Tailwind CSS, and LangChain.js. The server invokes Groq through LangChain's `ChatGroq`.
 
 ## Run locally
 
-Requires Node.js 20.9 or later and an OpenAI API key with model access.
+Requires Node.js 20.9 or later and a [Groq API key](https://console.groq.com/keys). The default model is available on Groq’s free tier, subject to [rate limits](https://console.groq.com/docs/rate-limits).
 
 ```sh
 npm ci
 cp .env.example .env.local
-npm run dev
 ```
 
-Set `OPENAI_API_KEY` in `.env.local` before starting the server. Open http://localhost:3000. The default model is `gpt-4.1-mini`. Set `OPENAI_MODEL` to choose another compatible model. The API key stays on the server and `.env.local` is ignored by Git.
+Set `GROQ_API_KEY` in `.env.local`, run `npm run dev`, and open http://localhost:3000. The default model is `openai/gpt-oss-20b`, served by Groq. Set `GROQ_MODEL` to choose another supported chat model. The API key stays on the server and `.env.local` is ignored by Git.
 
 ## Behavior
 
@@ -24,6 +23,8 @@ Set `OPENAI_API_KEY` in `.env.local` before starting the server. Open http://loc
 Run `npm run build` to check the production build.
 
 ## Screenshots
+
+These screenshots show the interface before the provider switch to Groq.
 
 - [Welcome screen](screenshots/welcome.jpg)
 - [Markdown conversation with a mocked OpenAI response](screenshots/conversation-demo.jpg)

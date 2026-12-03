@@ -101,7 +101,7 @@ export default function ChatPage() {
           <p className="caption mb-3">CURRENT CHAT</p>
           <div className="current flex items-center gap-2"><MessageSquare size={16} className="shrink-0" /><span className="truncate">{messages[0]?.content || "New conversation"}</span></div>
         </div>
-        <div className="sidebar-footer mt-auto"><span className="provider-dot" /> OpenAI via LangChain</div>
+        <div className="sidebar-footer mt-auto"><span className="provider-dot" /> Groq via LangChain</div>
       </aside>
       <main className="flex min-w-0 flex-1 flex-col">
         <header className="topbar flex items-center justify-between">
