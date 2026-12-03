@@ -28,4 +28,3 @@ Run `npm run build` to check the production build.
 - [Welcome screen](screenshots/welcome.jpg)
 - [Markdown conversation with a mocked OpenAI response](screenshots/conversation-demo.jpg)
 - [Error and retry state](screenshots/retry.jpg)
-- [Desktop layout](screenshots/desktop.jpg)
